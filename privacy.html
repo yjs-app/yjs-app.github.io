@@ -15,7 +15,7 @@
 
 <main class="wrap">
   <h1>DuoRing – Privacy policy</h1>
-  <p class="small">Last updated: 22 December 2026 · Developer: YJ's App · Contact: <a href="mailto:yjdh1126@gmail.com">yjdh1126@gmail.com</a></p>
+  <p class="small">Last updated: 25 December 2026 · Developer: YJ's App · Contact: <a href="mailto:yjdh1126@gmail.com">yjdh1126@gmail.com</a></p>
 
   <h2>In short</h2>
   <ul>
@@ -36,6 +36,7 @@
     <tr><td>Network and Wi-Fi state</td><td>Showing whether Wi-Fi or mobile data is connected. The app cannot send or receive data.</td></tr>
     <tr><td>Notifications</td><td>The timer's alarm, the free trial notices and the quiet notice shown with realtime widget updates.</td></tr>
     <tr><td>Notification access (optional)</td><td>Showing new notifications, playing media and screen recording on the Dynamic Ring. See "Notification access" below.</td></tr>
+    <tr><td>Camera and microphone in use (not a permission)</td><td>Showing on the ring that the camera or microphone is in use. Android only tells DuoRing that one is in use; DuoRing does not take pictures or record.</td></tr>
     <tr><td>Foreground service, start at boot</td><td>Keeping the ring and widgets up to date, also after the phone restarts.</td></tr>
     <tr><td>Exact alarms, vibration</td><td>Timer alarm.</td></tr>
     <tr><td>Shizuku (optional)</td><td>Only for hiding the phone's own status bar icons, if you use that feature with the separate Shizuku app.</td></tr>
@@ -45,9 +46,9 @@
   <p>DuoRing uses Android's accessibility service. It is switched on by you in the phone's settings, after an explanation inside the app, and you can switch it off at any time.</p>
   <ul>
     <li><b>Which app is in front.</b> Only the name of the app (its package name) is looked at, to hide the ring over banking apps or on the home screen. The name is not saved or sent anywhere.</li>
-    <li><b>Scrolling or a tap happened.</b> Only that something scrolled or was tapped, never what. Used with the option that matches the ring to the background (taps are received only while it is on).</li>
-    <li><b>A few status bar pixels</b> – only if you turn on "Match the colour to the background". A screenshot is taken a few times in the first 7 seconds after an app opens, when its screen changes or scrolling stops (at most once a second), shortly after you tap something in it, and about every 3 seconds while you use an app, also in power saving. Each home and lock screen is checked once and remembered until the wallpaper changes. Each time, only the brightness of a few pixels beside the ring is measured, to colour the ring and its text, and the screenshot is dropped at once. It is never saved or sent.</li>
-    <li><b>Gestures</b> – only if you turn on "Tap the ring to go up". Tapping the ring makes one swipe down the middle of the screen for you.</li>
+    <li><b>Scrolling or a tap happened.</b> Only which app it was in and whether the page has reached the top, never what is on the screen or what you tapped. Used with the option that matches the ring to the background and with "Scroll to the top" (taps are received only while the colour option is on).</li>
+    <li><b>A few status bar pixels</b> – only if you turn on "Background brightness". A screenshot is taken a few times in the first 7 seconds after an app opens, when its screen changes or scrolling stops (at most once a second), shortly after you tap something in it, and about every 3 seconds while you use an app, also in power saving. Each lock screen is checked once and remembered. Home screens are remembered too, but checked again when you return home (at most once every 2 minutes), when the wallpaper changes and after you change the ring's place or look. With a new wallpaper or a moved ring, lock screens are checked again as well. Each time, only the brightness of a few pixels beside the ring is measured, to colour the ring and its text, and the screenshot is dropped at once. It is never saved or sent.</li>
+    <li><b>Gestures</b> – only if you turn on "Scroll to the top". Tapping the ring makes one swipe down the middle of the screen for you.</li>
     <li>DuoRing does <b>not</b> read the text, messages, passwords or any other content on your screen.</li>
   </ul>
 
@@ -56,6 +57,8 @@
   <ul>
     <li><b>Read:</b> the app a notification is from, its title and text, how many there are, the playing track and its cover, and the recording notification of Samsung's screen recorder.</li>
     <li><b>Used for:</b> showing them on the ring and its bar. Tapping a shown notification opens the app; one that goes away when tapped is also cleared from the notification shade.</li>
+    <li><b>The check button:</b> tapping the check on a notification's window also removes that notification from your phone's notification shade. This happens only when you tap it, and the message itself isn't deleted.</li>
+    <li><b>On a call:</b> DuoRing only checks whether the phone's ongoing call notification is there, to show "On a call" and open the call screen when you tap it. It does not read the caller's name or number for this, and it cannot hear the call.</li>
     <li>Nothing is saved or sent off your phone.</li>
   </ul>
 
